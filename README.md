@@ -1,5 +1,12 @@
 # Reef
 
+<!-- product-intro-video -->
+<a href="https://github.com/awdemos/reef/releases/download/intro-video/awdemos-reef-intro.mp4"><img src="https://github.com/awdemos/reef/releases/download/intro-video/awdemos-reef-preview.gif" alt="Reef intro video preview (click for full video with sound)" width="100%"></a>
+
+<p align="center"><a href="https://github.com/awdemos/reef/releases/download/intro-video/awdemos-reef-intro.mp4">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/reef/releases/download/intro-video/awdemos-reef-poster.jpg">Poster image</a></p>
+<!-- /product-intro-video -->
+
+
 Reef is a Rust control plane for the CowabungaAI project. It serves OpenAI-compatible HTTP endpoints, orchestrates runs through an async worker, talks to inference backends over gRPC, and stores state in Postgres, libSQL, or memory.
 
 ## Why it exists
