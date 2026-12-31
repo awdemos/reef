@@ -1,5 +1,7 @@
 # Reef
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 Reef is a Rust control plane for the CowabungaAI project. It serves OpenAI-compatible HTTP endpoints, orchestrates runs through an async worker, talks to inference backends over gRPC, and stores state in Postgres, libSQL, or memory.
 
 ## Why it exists
